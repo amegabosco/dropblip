@@ -1,0 +1,32 @@
+name: Modern
+identifier: com.example.modern
+icon: circle filled M
+requirements: [text]
+after: show-result
+options:
+  - identifier: engine
+    type: multiple
+    label: Engine
+    values: [google, ddg]
+  - identifier: loud
+    type: boolean
+    label: Loud
+    defaultValue: false
+actions:
+  - title: Search
+    url: https://example.com/?q=***
+    after: null
+  - title: Count
+    shell script: echo -n "$POPCLIP_TEXT" | wc -c
+    interpreter: zsh
+  - title: Only digits
+    regex: '\d+'
+    applescript: return "{popclip text}"
+    icon: null
+  - title: Loud only
+    requirements: [text, option-loud=1]
+    key combo: command b
+  - title: More
+    submenu:
+      - title: Child
+        url: https://example.com/child?q={popclip text}

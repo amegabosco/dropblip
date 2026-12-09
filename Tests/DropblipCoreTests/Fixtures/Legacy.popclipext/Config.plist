@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Extension Name</key>
+	<string>Legacy Shout</string>
+	<key>Extension Identifier</key>
+	<string>com.example.legacy-shout</string>
+	<key>Required Software Version</key>
+	<integer>701</integer>
+	<key>Actions</key>
+	<array>
+		<dict>
+			<key>Title</key>
+			<string>Shout</string>
+			<key>Image File</key>
+			<string>icon.png</string>
+			<key>Shell Script File</key>
+			<string>shout.sh</string>
+			<key>Requirements</key>
+			<array>
+				<string>copy</string>
+				<string>paste</string>
+			</array>
+			<key>After</key>
+			<string>paste-result</string>
+			<key>Blocked Apps</key>
+			<array>
+				<string>com.apple.Terminal</string>
+			</array>
+		</dict>
+	</array>
+	<key>Options</key>
+	<array>
+		<dict>
+			<key>Option Identifier</key>
+			<string>suffix</string>
+			<key>Option Type</key>
+			<string>string</string>
+			<key>Option Label</key>
+			<string>Suffix</string>
+			<key>Option Default Value</key>
+			<string>!</string>
+		</dict>
+	</array>
+</dict>
+</plist>
