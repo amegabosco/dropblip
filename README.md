@@ -13,7 +13,7 @@ scripts/build-app.sh          # builds build/Dropblip.app (ad-hoc signed, local 
 open build/Dropblip.app
 ```
 
-On first launch macOS asks for **Accessibility** access (System Settings → Privacy & Security → Accessibility). Dropblip needs it to read the selected text and to send key presses. Because local builds are ad-hoc signed, macOS may forget the permission after a rebuild: toggle Dropblip off and on in that list.
+On first launch macOS asks for **Accessibility** access (System Settings → Privacy & Security → Accessibility). Dropblip needs it to read the selected text and to send key presses. The build script signs with your Apple Development certificate if you have one, so the permission survives rebuilds. Without one it signs ad-hoc, and macOS forgets the permission after each rebuild: remove Dropblip from that list and add it again.
 
 Run the tests and the compatibility checker:
 
